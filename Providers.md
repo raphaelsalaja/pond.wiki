@@ -63,6 +63,13 @@ On your computer, encrypted with your system's secure storage. Pond never upload
 </details>
 
 <details>
+<summary><strong>Does Pond read my Codex or Claude Code sign-in?</strong></summary>
+
+No. Pond runs the official tool on your computer and never reads or copies its tokens. Codex needs a ChatGPT sign-in saved to a file, and on Windows that takes Developer Mode. If Codex keeps its sign-in in your system keychain, Pond shows you how to make a file-based one. The tool's own tools, MCP servers, and customizations stay off while Pond uses it.
+
+</details>
+
+<details>
 <summary><strong>Does removing Codex or Claude Code sign me out?</strong></summary>
 
 No. It disconnects Pond only. Sign out in the tool itself.
