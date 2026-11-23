@@ -67,6 +67,6 @@ Pond downloads updates in the background and installs them when it quits. To che
 <details>
 <summary><strong>Can I build it from source?</strong></summary>
 
-Yes. See the [README](https://github.com/raphaelsalaja/pond#development) and [CONTRIBUTING.md](https://github.com/raphaelsalaja/pond/blob/main/docs/CONTRIBUTING.md).
+Yes. See the [README](https://github.com/raphaelsalaja/pond#development) and [CONTRIBUTING.md](https://github.com/raphaelsalaja/pond/blob/main/.github/CONTRIBUTING.md).
 
 </details>
