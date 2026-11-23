@@ -43,7 +43,7 @@ Saves from Sources stay out of the [Inbox](Inbox) by default. Turn on **Source S
 <details>
 <summary><strong>Is this allowed?</strong></summary>
 
-Pond reads only what your own Account can see, at a careful pace, and stops when a site pushes back. You're responsible for following each site's terms. Read [Responsible Use](https://github.com/raphaelsalaja/pond/blob/main/RESPONSIBLE-USE.md).
+Pond reads only what your own Account can see, at a careful pace, and stops when a site pushes back. You're responsible for following each site's terms. Read [Responsible Use](https://github.com/raphaelsalaja/pond/blob/main/docs/responsible-use.md).
 
 </details>
 

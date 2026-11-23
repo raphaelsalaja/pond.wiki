@@ -1,4 +1,4 @@
-Pond is local-first. Your library, search index, and settings live on your computer. There's no Pond account, no Pond cloud, and no usage tracking. The full policy is in [PRIVACY.md](https://github.com/raphaelsalaja/pond/blob/main/PRIVACY.md).
+Pond is local-first. Your library, search index, and settings live on your computer. There's no Pond account, no Pond cloud, and no usage tracking. Read the full [privacy policy](https://github.com/raphaelsalaja/pond/blob/main/docs/privacy.md).
 
 ## What stays on your computer
 
