@@ -42,6 +42,6 @@ Pond takes files, images, and links dragged from another app. Text and other kin
 <details>
 <summary><strong>Which file types does Pond preview?</strong></summary>
 
-See [Supported File Formats](https://github.com/raphaelsalaja/pond/blob/main/docs/supported-formats.md). Pond still keeps files it can't preview.
+See [Supported File Formats](Supported-File-Formats). Pond still keeps files it can't preview.
 
 </details>

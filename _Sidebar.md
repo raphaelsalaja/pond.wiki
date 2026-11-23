@@ -6,6 +6,7 @@
 - **Save**
   - [Import Files and Links](Import-Files-and-Links)
   - [Import from Other Apps](Import-from-Other-Apps)
+  - [Supported File Formats](Supported-File-Formats)
   - [Downloads](Downloads)
   - [Watched Folder](Watched-Folder)
   - [Save Links](Save-Links)
@@ -45,6 +46,7 @@
   - [Providers](Providers)
   - [Model Context Protocol](Model-Context-Protocol)
   - [Local API](Local-API)
+    - [Local API Reference](Local-API-Reference)
   - [Command Line](Command-Line)
 - **Settings**
   - [Preferences](Preferences)
@@ -56,4 +58,5 @@
 - **Help**
   - [Troubleshooting](Troubleshooting)
   - [Privacy and Data](Privacy-and-Data)
+  - [Roadmap](Roadmap)
   - [Editing the Wiki](Editing-the-Wiki)

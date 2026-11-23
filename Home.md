@@ -17,6 +17,7 @@ Shortcuts are written with Mac keys. On Windows and Linux, Ctrl replaces ⌘ and
 | --- | --- |
 | [Import Files and Links](Import-Files-and-Links) | Brings in files, folders, links, and clipboard images, by menu, drag, or paste |
 | [Import from Other Apps](Import-from-Other-Apps) | Moves an Eagle library, mymind export, bookmarks, or a platform data export into Pond |
+| [Supported File Formats](Supported-File-Formats) | Which formats Pond previews and opens, and how it keeps every original |
 | [Downloads](Downloads) | Downloads video or audio from a link and shows every file Pond is fetching |
 | [Watched Folder](Watched-Folder) | Imports anything you drop into a folder on your computer |
 | [Save Links](Save-Links) | Saves in the background from a `pond://save` link, Apple Shortcuts, or the Share menu |
@@ -72,6 +73,7 @@ Shortcuts are written with Mac keys. On Windows and Linux, Ctrl replaces ⌘ and
 | [Providers](Providers) | Connects the models your fish use, with your key, a local host, or a subscription |
 | [Model Context Protocol](Model-Context-Protocol) | Lets Cursor, Claude, and other apps search your library, and gives fish tools |
 | [Local API](Local-API) | Lets scripts and apps on your computer use your library over HTTP |
+| [Local API Reference](Local-API-Reference) | Every route, error code, and MCP tool, and the versioning promise |
 | [Command Line](Command-Line) | Runs Pond from a terminal with the `pond` command |
 
 ## Settings
@@ -91,4 +93,5 @@ Shortcuts are written with Mac keys. On Windows and Linux, Ctrl replaces ⌘ and
 | --- | --- |
 | [Troubleshooting](Troubleshooting) | Fixes for common problems, and how to report a bug |
 | [Privacy and Data](Privacy-and-Data) | What stays on your computer and what leaves it |
+| [Roadmap](Roadmap) | What's planned next, and what has shipped |
 | [Editing the Wiki](Editing-the-Wiki) | How to add or fix a page |

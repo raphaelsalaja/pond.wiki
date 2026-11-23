@@ -71,4 +71,4 @@ Yes, for X, Instagram, TikTok, Reddit, and Google Takeout. Choose **File → Imp
 
 </details>
 
-Developers adding a site can see the [generated source list](https://github.com/raphaelsalaja/pond/blob/main/docs/supported-sources.md) and [CONTRIBUTING.md](https://github.com/raphaelsalaja/pond/blob/main/docs/CONTRIBUTING.md).
+To add a site, see [Add a source](https://github.com/raphaelsalaja/pond/blob/main/docs/CONTRIBUTING.md#add-a-source) in the contributing guide.

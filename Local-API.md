@@ -36,7 +36,7 @@ curl -X POST -H "Authorization: Bearer $POND_TOKEN" \
   http://127.0.0.1:41610/api/v2/enqueue
 ```
 
-For JavaScript and TypeScript, install the [`pond-api`](https://www.npmjs.com/package/pond-api) client. The [full API reference](https://github.com/raphaelsalaja/pond/blob/main/docs/api.md) lists every route.
+For JavaScript and TypeScript, install the [`pond-api`](https://www.npmjs.com/package/pond-api) client. The [Local API Reference](Local-API-Reference) lists every route and error code.
 
 ## The Local API Token
 
