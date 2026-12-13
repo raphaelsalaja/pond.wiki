@@ -2,10 +2,14 @@ The `pond` command searches, saves, and organizes your library from a terminal, 
 
 ## Set it up
 
-1. Install it with npm:
+1. The `pond` command isn't on npm yet. It comes in the next release. Until then, install it from the repository:
 
    ```bash
-   npm install --global @pond/cli
+   git clone https://github.com/raphaelsalaja/pond.git && cd pond
+   pnpm install
+   cd packages/cli
+   pnpm build && pnpm pack
+   npm install --global ./pond-cli-*.tgz
    ```
 
 2. Copy the token from **Settings → Preferences → Integrations → Raycast**, or make one in **Settings → Local API**.
